@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Yurii S. automation portfolio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://samokyshynyurii-hub.github.io/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://samokyshynyurii-hub.github.io/">
+<meta property="og:title" content="Yurii S. automation portfolio">
+<meta property="og:description" content="I turn repetitive spreadsheet and data work into small tools. See four personal projects.">
+<meta property="og:image" content="https://samokyshynyurii-hub.github.io/media/preview.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffd84a'/%3E%3Cpath d='M8 23V14M16 23V8M24 23v-6' stroke='%23101418' stroke-width='4'/%3E%3C/svg%3E">
+<meta name="description" content="I turn repetitive spreadsheet and data work into small tools. See four personal projects.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#f3f4f2);--mut:light-dark(#4d5762,#b3bcc5);--line:light-dark(#d9dde1,#333b44);--soft:light-dark(#f3f4f5,#1a2027);--yel:#ffd84a;--red:light-dark(#b3261e,#ff9d94)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,5vw,76px) max(16px,calc((100vw - 1200px)/2),4vw)}
+.yel{background:var(--yel);color:#101418}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-bottom:clamp(24px,4vw,52px)}
+nav b{margin-right:auto;font-size:18px}nav a{padding:10px 0;font-weight:600;font-size:15px;text-decoration:none}
+a{color:inherit;text-underline-offset:4px}a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,4.6vw,52px);line-height:1.06;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.1;letter-spacing:-.02em}h3{font-size:20px;line-height:1.3}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,60px);align-items:center}
+.hero p{margin:20px 0 26px;max-width:46ch}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:#101418;color:#fff;border-radius:6px;font-weight:700;text-decoration:none;margin:0 14px 10px 0}
+.btn.alt{background:none;color:#101418;box-shadow:inset 0 0 0 2px #101418}
+.sheet{background:var(--bg);color:var(--ink);border-radius:10px;padding:clamp(14px,2vw,24px);box-shadow:0 14px 34px #5a460030}
+.tabs{display:flex;gap:8px;margin-bottom:16px}
+.tabs button{flex:1;font:600 15px Manrope,system-ui,sans-serif;min-height:44px;border:1px solid var(--line);border-radius:6px;background:none;color:inherit;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.view{min-height:350px}.kpi{display:flex;flex-wrap:wrap;gap:8px 28px;margin-bottom:14px}.kpi strong{display:block;font-size:27px;line-height:1.2}
+small,.kpi span,.note{font-size:13.5px;color:var(--mut)}
+.chart{display:flex;align-items:flex-end;gap:3px;height:128px;border-bottom:1px solid var(--ink)}.chart i{flex:1;background:var(--mut);opacity:.55}.chart .top{background:var(--yel);opacity:1;box-shadow:inset 0 0 0 1px #101418}
+.ax{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);padding:4px 0 12px}
+.al{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid var(--line);font-size:14.5px}.al b{color:var(--red);text-align:right}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 8px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}td.gap{background:light-dark(#fbe3e1,#4a2422)}
+.job{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(22px,4vw,56px);align-items:center;padding-top:clamp(32px,4.5vw,64px)}
+.job:nth-of-type(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.job:nth-of-type(even) .pic{order:2}.pic video,.pic img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:#101418}
+.pic video{aspect-ratio:16/9}.job p{margin-top:12px}.job ul{margin:16px 0;padding-left:20px}.job li{margin:6px 0}.job a{font-weight:700;display:inline-block;padding:8px 0}
+.cols.four{grid-template-columns:repeat(2,minmax(0,1fr))}.soft{background:var(--soft)}.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:30px}.cols p{margin-top:8px;color:var(--mut)}.cols>div{border-top:2px solid var(--ink);padding-top:16px}
+.end{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px;align-items:center}.end p{margin-top:12px;max-width:52ch}
+footer{padding-top:26px!important;padding-bottom:26px!important;font-size:14px;color:var(--mut)}
+@media(max-width:820px){.hero,.job,.job:nth-of-type(even),.end,.cols,.cols.four{grid-template-columns:minmax(0,1fr)}.job:nth-of-type(even) .pic{order:0}}
+@media(max-width:480px){nav b{flex-basis:100%}.view{min-height:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="band yel">
+<nav aria-label="Main"><b>Yurii S.</b><a href="#work">Work</a><a href="#services">Services</a><a href="#process">How I work</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div>
+<h1>I turn repetitive spreadsheet work into small tools</h1>
+<p>Sales reports, shipping labels, contact lists and private AI assistants for small businesses. Below are four projects you can inspect.</p>
+<a class="btn" href="#work">See the work</a><a class="btn alt" href="#contact">Contact me</a></div>
+<div class="sheet"><div class="tabs"><button id="t-report" aria-pressed="true">Finished report</button><button id="t-raw" aria-pressed="false">Shopify export</button></div>
+<div class="view" id="v-report"><div class="kpi"><div><strong>$4,675.00</strong><span>net sales, 84 orders</span></div><div><strong>$58.44</strong><span>average order</span></div></div>
+<div class="chart" id="chart" role="img" aria-label="Daily net sales, Nov 16 to Dec 5. The best day is Nov 28 with $510.79."></div>
+<div class="ax"><span>Nov 16</span><span>Best day: Nov 28, $510.79</span><span>Dec 5</span></div><div id="alerts"></div></div>
+<div class="view" id="v-raw" hidden><table><thead><tr><th>Name</th><th>Status</th><th>Total</th><th>Product</th></tr></thead><tbody id="raw"></tbody></table><p class="note" style="margin-top:14px">Shopify writes one row per product and puts the order total only on the first one. The tool joins the rows back into orders.</p></div>
+<small>Sample store data, not a real customer.</small></div></div></header>
+
+<main><section class="band" id="work"><h2>Four projects, open to inspect</h2>
+<article class="job"><div class="pic"><video controls preload="none" poster="media/shopify.png" src="media/shopify.mp4" aria-label="Shopify to Sheets demo, 63 seconds"></video></div>
+<div><h3>Shopify orders to a sales report</h3><p>For store owners who rebuild the same spreadsheet every week. One run turns the orders export into five clean tabs in Excel or Google Sheets.</p>
+<ul><li>Daily sales, best sellers and refunds</li><li>Late shipments and unpaid orders are flagged</li><li>Run it again with a new export and nothing is duplicated</li></ul>
+<a href="https://github.com/samokyshynyurii-hub/shopify-sheets-sync">Code and instructions on GitHub</a><br><small>Python, Google Sheets API, Excel</small></div></article>
+<article class="job"><div class="pic"><video controls preload="none" poster="media/shipbot.png" src="media/shipbot.mp4" aria-label="ShipBot demo, 49 seconds"></video></div>
+<div><h3>Order files to shipping labels</h3><p>For sellers who type addresses into a carrier website one by one. ShipBot reads an orders file and makes one PDF label per order.</p>
+<ul><li>Puts all items of an order into one parcel</li><li>Stops orders with missing address fields before a label is made</li><li>Skips orders that already have a label</li></ul>
+<a href="https://github.com/samokyshynyurii-hub/shipbot-demo">Code and instructions on GitHub</a><br><small>Python, FedEx API. The demo makes test labels, not valid for shipping.</small></div></article>
+<article class="job"><div class="pic"><video controls preload="none" poster="media/crm.png" src="media/crm.mp4" aria-label="Sheet CRM demo, 42 seconds"></video></div>
+<div><h3>A contact sheet you can talk to</h3><p>For small teams that keep clients in a Google Sheet. Ask Claude for a phone number or tell it to add a person, in plain words.</p>
+<ul><li>Finds people by name, company, phone, email or notes</li><li>Refuses duplicate emails and phone numbers</li><li>Has no edit or delete tool, so it cannot change or remove existing contacts</li></ul>
+<a href="https://github.com/samokyshynyurii-hub/sheet-crm-mcp">Code and tests on GitHub</a><br><small>JavaScript, Model Context Protocol, Cloudflare Workers</small></div></article>
+<article class="job"><div class="pic"><img src="media/local-ai.jpg" width="1084" height="744" loading="lazy" alt="Local AI app on a Mac showing installed models and memory use"></div>
+<div><h3>A private AI assistant on your own Mac</h3><p>For people who don't want their documents in a cloud service. The models run on the computer, and only optional web search goes online.</p>
+<ul><li>Chat about documents and photos, plus voice input</li><li>Picks a suitable model for each request</li><li>Fits a Mac with an M1 chip and 16 GB of memory</li></ul>
+<a href="https://github.com/samokyshynyurii-hub/local-ai-mac">Code and installer on GitHub</a><br><small>Swift, Python, open AI models</small></div></article></section>
+
+<section class="band soft" id="services"><h2>What I can build for you</h2><div class="cols four">
+<div><h3>Reports that update themselves</h3><p>Clean, merge and sum up CSV, Excel or Google Sheets files the same way every time.</p></div>
+<div><h3>Labels straight from your orders</h3><p>Order files turned into shipping labels, with incomplete addresses held back for you to fix.</p></div>
+<div><h3>Claude connected to your data</h3><p>An assistant that looks things up or adds records in your sheet, with only the permissions you choose.</p></div>
+<div><h3>AI that stays on your computer</h3><p>Questions about documents and photos answered locally, without uploading them to a cloud service.</p></div></div></section>
+
+<section class="band" id="process"><h2>How I work</h2><div class="cols">
+<div><h3>You describe the task</h3><p>Plain words are enough. Send a sample file with private details removed.</p></div>
+<div><h3>You see a demo first</h3><p>I build a working version on your sample, so you can check the result before the final delivery.</p></div>
+<div><h3>You get the finished tool</h3><p>It comes with the code and simple instructions. I build with Claude, an AI assistant, and check the result on your sample before I send it.</p></div></div></section>
+
+<section class="band yel" id="contact"><div class="end"><div><h2>Which task do you repeat every week?</h2><p>Tell me what goes in, what should come out and how often you do it. If I'm not the right person for it, I'll say so.</p></div>
+<div><a class="btn" href="https://www.linkedin.com/in/yurii-samokyshyn-7b5611454/">Message me on LinkedIn</a><p style="font-size:15px">Code samples: <a href="https://github.com/samokyshynyurii-hub">github.com/samokyshynyurii-hub</a></p></div></div></section></main>
+<footer class="band">Personal projects. All names, orders and contacts in the demos are made up.</footer>
+<script>{
+const $=i=>document.getElementById(i);
+const days=[88.68,258.41,165.58,207.12,416.20,140.31,168.15,221.85,153.67,41.62,222.36,247.09,510.79,328.68,320.45,495.65,143.74,189.36,228.60,126.69];
+$('chart').innerHTML=days.map(d=>`<i${d===510.79?' class="top"':''} style="height:${d/5.1079}%"></i>`).join('');
+$('alerts').innerHTML=[['#1021 Tyler Morgan','Not shipped for 13 days'],['#1051 Chris Evans','Not shipped for 6 days'],['#1080 Grace Liu','Payment pending']].map(a=>`<div class="al"><span>${a[0]}</span><b>${a[1]}</b></div>`).join('');
+$('raw').innerHTML=[['#1001','paid','63.52','Stoneware Serving Bowl'],['#1002','paid','25.16','Linen Tea Towel (Set of 2)'],['#1003','paid','139.39','Ceramic Pour-Over Coffee Set'],['#1003','','','Matcha Whisk Kit'],['#1004','paid','38.46','Soy Candle - Cedar &amp; Smoke']].map(r=>'<tr>'+r.map(c=>c?`<td>${c}</td>`:'<td class="gap"></td>').join('')+'</tr>').join('');
+const show=k=>['report','raw'].forEach(n=>{$('v-'+n).hidden=n!==k;$('t-'+n).setAttribute('aria-pressed',n===k)});
+$('t-report').onclick=()=>show('report');$('t-raw').onclick=()=>show('raw');
+}</script></body></html>
